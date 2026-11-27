@@ -1,0 +1,1511 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Siva Clothings</title>
+
+
+    <style>
+
+        /* =================================
+           BASIC RESET
+        ================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f3ee;
+            color: #222;
+        }
+
+
+        /* =================================
+           NAVIGATION
+        ================================= */
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 70px;
+
+            background: rgba(15, 15, 15, 0.96);
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            padding: 0 8%;
+
+            z-index: 1000;
+        }
+
+        .logo {
+            color: white;
+
+            font-size: 26px;
+
+            font-weight: bold;
+
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #d4a373;
+        }
+
+        nav ul {
+            display: flex;
+
+            list-style: none;
+
+            gap: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+
+            text-decoration: none;
+
+            font-size: 16px;
+
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #d4a373;
+        }
+
+
+        /* =================================
+           GENERAL SECTIONS
+        ================================= */
+
+        section {
+            min-height: 100vh;
+
+            padding-top: 70px;
+        }
+
+
+        /* =================================
+           HOME SECTION
+        ================================= */
+
+        #home {
+
+            min-height: 100vh;
+
+            display: flex;
+
+            align-items: center;
+
+            padding-left: 8%;
+            padding-right: 8%;
+
+            background:
+
+                linear-gradient(
+                    rgba(0, 0, 0, 0.50),
+                    rgba(0, 0, 0, 0.50)
+                ),
+
+                url("https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=2000&q=85")
+
+                center / cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 650px;
+
+            color: white;
+        }
+
+        .hero-content h1 {
+
+            font-size: 65px;
+
+            line-height: 1.05;
+
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: #e4b77b;
+        }
+
+        .hero-content p {
+
+            font-size: 20px;
+
+            line-height: 1.7;
+
+            margin-bottom: 30px;
+        }
+
+        .btn {
+
+            display: inline-block;
+
+            padding: 15px 30px;
+
+            background: #d4a373;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 6px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+
+            background: #b77b43;
+
+            transform: translateY(-3px);
+        }
+
+
+        /* =================================
+           COLLECTION SECTION
+        ================================= */
+
+        #collection {
+
+            padding: 100px 8%;
+
+            background: #f7f3ee;
+        }
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+
+            font-size: 44px;
+
+            margin-bottom: 12px;
+        }
+
+        .section-title p {
+
+            color: #777;
+
+            font-size: 17px;
+        }
+
+
+        /* =================================
+           PRODUCTS
+        ================================= */
+
+        .products {
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 30px;
+        }
+
+
+        /* PRODUCT CARD */
+
+        .card {
+
+            background: white;
+
+            border-radius: 12px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 8px 25px
+                rgba(0, 0, 0, 0.10);
+
+            transition: 0.3s;
+        }
+
+        .card:hover {
+
+            transform: translateY(-10px);
+
+            box-shadow:
+                0 15px 35px
+                rgba(0, 0, 0, 0.15);
+        }
+
+
+        /* PRODUCT IMAGE */
+
+        .card img {
+
+            width: 100%;
+
+            height: 360px;
+
+            object-fit: cover;
+
+            display: block;
+
+            transition: 0.4s;
+        }
+
+        .card:hover img {
+
+            transform: scale(1.04);
+        }
+
+
+        /* PRODUCT TEXT */
+
+        .card-content {
+
+            padding: 22px;
+
+            text-align: center;
+        }
+
+        .card-content h3 {
+
+            font-size: 22px;
+
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+
+            color: #777;
+
+            margin-bottom: 15px;
+
+            line-height: 1.5;
+        }
+
+        .price {
+
+            color: #b77b43;
+
+            font-size: 20px;
+
+            font-weight: bold;
+        }
+
+
+        /* =================================
+           CONTACT SECTION
+        ================================= */
+
+        #contact {
+
+            min-height: 100vh;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+            text-align: center;
+
+            padding: 70px 20px;
+
+            color: white;
+
+            background:
+
+                linear-gradient(
+                    rgba(0, 0, 0, 0.75),
+                    rgba(0, 0, 0, 0.75)
+                ),
+
+                url("https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=2000&q=85")
+
+                center / cover no-repeat;
+        }
+
+        .contact-box {
+
+            width: 100%;
+
+            max-width: 650px;
+        }
+
+        .contact-box h2 {
+
+            font-size: 50px;
+
+            margin-bottom: 20px;
+        }
+
+        .contact-box > p {
+
+            font-size: 18px;
+
+            line-height: 1.8;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* CONTACT INFORMATION */
+
+        .contact-info {
+
+            margin: 25px 0;
+        }
+
+        .contact-info div {
+
+            margin: 15px;
+
+            font-size: 19px;
+        }
+
+        .contact-info a {
+
+            color: #e4b77b;
+
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+
+            text-decoration: underline;
+        }
+
+
+        /* =================================
+           CONTACT FORM
+        ================================= */
+
+        .contact-form {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 12px;
+
+            margin-top: 25px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 6px;
+
+            font-size: 16px;
+
+            outline: none;
+        }
+
+        .contact-form textarea {
+
+            height: 110px;
+
+            resize: none;
+        }
+
+        .contact-form button {
+
+            padding: 14px;
+
+            border: none;
+
+            background: #d4a373;
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            border-radius: 6px;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .contact-form button:hover {
+
+            background: #b77b43;
+        }
+
+
+        /* =================================
+           FOOTER
+        ================================= */
+
+        footer {
+
+            background: #111;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+
+            font-size: 15px;
+
+            letter-spacing: 2px;
+        }
+
+
+        /* =================================
+           50% SALE POPUP
+        ================================= */
+
+        .sale-overlay {
+
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+
+            background:
+                rgba(0, 0, 0, 0.75);
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            z-index: 5000;
+
+            opacity: 1;
+
+            visibility: visible;
+
+            transition:
+                opacity 0.4s ease,
+                visibility 0.4s ease;
+        }
+
+
+        /* HIDDEN POPUP */
+
+        .sale-overlay.hidden {
+
+            opacity: 0;
+
+            visibility: hidden;
+        }
+
+
+        /* POPUP BOX */
+
+        .sale-popup {
+
+            width: 90%;
+
+            max-width: 500px;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #171717,
+                    #292929
+                );
+
+            color: white;
+
+            padding: 50px 35px;
+
+            border-radius: 20px;
+
+            text-align: center;
+
+            position: relative;
+
+            box-shadow:
+                0 20px 60px
+                rgba(0, 0, 0, 0.5);
+
+            animation:
+                popupAnimation 0.6s ease;
+        }
+
+
+        /* POPUP ANIMATION */
+
+        @keyframes popupAnimation {
+
+            0% {
+
+                transform:
+                    scale(0.5)
+                    translateY(50px);
+
+                opacity: 0;
+            }
+
+            100% {
+
+                transform:
+                    scale(1)
+                    translateY(0);
+
+                opacity: 1;
+            }
+        }
+
+
+        /* CLOSE BUTTON */
+
+        .close-popup {
+
+            position: absolute;
+
+            top: 15px;
+            right: 18px;
+
+            width: 35px;
+            height: 35px;
+
+            border: none;
+
+            border-radius: 50%;
+
+            background: rgba(255,255,255,0.15);
+
+            color: white;
+
+            font-size: 22px;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .close-popup:hover {
+
+            background: #d4a373;
+
+            transform: rotate(90deg);
+        }
+
+
+        /* SALE TOP TEXT */
+
+        .sale-popup .small-title {
+
+            color: #e4b77b;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 15px;
+        }
+
+
+        /* 50% */
+
+        .sale-popup h2 {
+
+            font-size: 90px;
+
+            line-height: 1;
+
+            color: #ffffff;
+
+            margin-bottom: 5px;
+
+            font-weight: 900;
+        }
+
+        .sale-popup h2 span {
+
+            font-size: 45px;
+
+            color: #e4b77b;
+        }
+
+
+        .sale-popup h3 {
+
+            font-size: 27px;
+
+            margin-bottom: 15px;
+
+            letter-spacing: 2px;
+        }
+
+        .sale-popup p {
+
+            color: #ddd;
+
+            font-size: 16px;
+
+            line-height: 1.6;
+
+            margin-bottom: 25px;
+        }
+
+
+        /* POPUP BUTTON */
+
+        .sale-button {
+
+            display: inline-block;
+
+            padding: 14px 30px;
+
+            background: #d4a373;
+
+            color: white;
+
+            border-radius: 6px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .sale-button:hover {
+
+            background: #b77b43;
+
+            transform: translateY(-3px);
+        }
+
+
+        /* SALE BADGE */
+
+        .sale-badge {
+
+            display: inline-block;
+
+            margin-top: 20px;
+
+            padding: 7px 15px;
+
+            border: 1px solid #d4a373;
+
+            border-radius: 30px;
+
+            color: #e4b77b;
+
+            font-size: 13px;
+
+            letter-spacing: 1px;
+        }
+
+
+        /* =================================
+           TABLET
+        ================================= */
+
+        @media (max-width: 900px) {
+
+            nav {
+
+                padding: 0 5%;
+            }
+
+            .products {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .hero-content h1 {
+
+                font-size: 52px;
+            }
+        }
+
+
+        /* =================================
+           MOBILE
+        ================================= */
+
+        @media (max-width: 600px) {
+
+            nav {
+
+                height: 65px;
+
+                padding: 0 4%;
+            }
+
+            .logo {
+
+                font-size: 18px;
+            }
+
+            nav ul {
+
+                gap: 10px;
+            }
+
+            nav ul li a {
+
+                font-size: 11px;
+            }
+
+            #home {
+
+                padding-left: 6%;
+                padding-right: 6%;
+            }
+
+            .hero-content h1 {
+
+                font-size: 40px;
+            }
+
+            .hero-content p {
+
+                font-size: 17px;
+            }
+
+            #collection {
+
+                padding-left: 6%;
+                padding-right: 6%;
+            }
+
+            .products {
+
+                grid-template-columns: 1fr;
+            }
+
+            .card img {
+
+                height: 400px;
+            }
+
+            .section-title h2 {
+
+                font-size: 36px;
+            }
+
+            .contact-box h2 {
+
+                font-size: 38px;
+            }
+
+
+            /* MOBILE POPUP */
+
+            .sale-popup {
+
+                padding: 45px 20px;
+            }
+
+            .sale-popup h2 {
+
+                font-size: 70px;
+            }
+
+            .sale-popup h2 span {
+
+                font-size: 35px;
+            }
+
+            .sale-popup h3 {
+
+                font-size: 22px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         NAVIGATION
+    ================================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            SIVA
+            <span>CLOTHINGS</span>
+
+        </div>
+
+
+        <ul>
+
+            <li>
+                <a href="#home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#collection">
+                    Collection
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+
+    <!-- =================================
+         50% SALE POPUP
+    ================================= -->
+
+    <div
+        class="sale-overlay"
+        id="salePopup"
+    >
+
+        <div class="sale-popup">
+
+
+            <!-- CLOSE BUTTON -->
+
+            <button
+                class="close-popup"
+                onclick="closeSale()"
+                aria-label="Close sale popup"
+            >
+                ×
+            </button>
+
+
+            <div class="small-title">
+
+                LIMITED TIME SALE
+
+            </div>
+
+
+            <h2>
+
+                50<span>%</span>
+
+            </h2>
+
+
+            <h3>
+
+                OFF EVERYTHING!
+
+            </h3>
+
+
+            <p>
+
+                Upgrade your wardrobe with
+                Siva Clothings.
+
+                Enjoy our special
+                <strong>50% OFF</strong>
+                sale for a limited time.
+
+            </p>
+
+
+            <a
+                href="#collection"
+                class="sale-button"
+                onclick="closeSale()"
+            >
+
+                SHOP NOW
+
+            </a>
+
+
+            <div class="sale-badge">
+
+                SIVA CLOTHINGS
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =================================
+         SECTION 1 - HOME
+    ================================= -->
+
+    <section id="home">
+
+        <div class="hero-content">
+
+
+            <h1>
+
+                Style That
+
+                <br>
+
+                Defines
+                <span>You.</span>
+
+            </h1>
+
+
+            <p>
+
+                Welcome to Siva Clothings —
+                where modern fashion meets
+                timeless style.
+
+                Discover clothing designed
+                to make every day
+                look extraordinary.
+
+            </p>
+
+
+            <a
+                href="#collection"
+                class="btn"
+            >
+
+                Explore Collection
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         SECTION 2 - COLLECTION
+    ================================= -->
+
+    <section id="collection">
+
+
+        <div class="section-title">
+
+
+            <h2>
+
+                Our Collection
+
+            </h2>
+
+
+            <p>
+
+                Discover our latest
+                fashion styles
+
+            </p>
+
+        </div>
+
+
+
+        <div class="products">
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85"
+                    alt="Classic Fashion Collection"
+                >
+
+                <div class="card-content">
+
+                    <h3>
+                        Classic Collection
+                    </h3>
+
+                    <p>
+                        Elegant styles
+                        for every occasion.
+                    </p>
+
+                    <div class="price">
+                        Starting ₹999
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85"
+                    alt="Modern Fashion Wear"
+                >
+
+                <div class="card-content">
+
+                    <h3>
+                        Modern Wear
+                    </h3>
+
+                    <p>
+                        Fresh designs
+                        for modern lifestyles.
+                    </p>
+
+                    <div class="price">
+                        Starting ₹1,299
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=85"
+                    alt="Premium Fashion"
+                >
+
+                <div class="card-content">
+
+                    <h3>
+                        Premium Styles
+                    </h3>
+
+                    <p>
+                        Premium fashion
+                        with a unique touch.
+                    </p>
+
+                    <div class="price">
+                        Starting ₹1,599
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT 4 -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85"
+                    alt="Casual Clothing"
+                >
+
+                <div class="card-content">
+
+                    <h3>
+                        Casual Wear
+                    </h3>
+
+                    <p>
+                        Comfortable outfits
+                        for everyday style.
+                    </p>
+
+                    <div class="price">
+                        Starting ₹899
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT 5 -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85"
+                    alt="Trendy Clothing"
+                >
+
+                <div class="card-content">
+
+                    <h3>
+                        Trendy Fashion
+                    </h3>
+
+                    <p>
+                        Stay stylish with
+                        our latest trends.
+                    </p>
+
+                    <div class="price">
+                        Starting ₹1,199
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT 6 -->
+
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85"
+                    alt="Elegant Clothing"
+                >
+
+                <div class="card-content">
+
+                    <h3>
+                        Elegant Wear
+                    </h3>
+
+                    <p>
+                        Beautiful designs
+                        for special moments.
+                    </p>
+
+                    <div class="price">
+                        Starting ₹1,499
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         SECTION 3 - CONTACT
+    ================================= -->
+
+    <section id="contact">
+
+
+        <div class="contact-box">
+
+
+            <h2>
+                Get In Touch
+            </h2>
+
+
+            <p>
+
+                Looking for your next
+                favorite outfit?
+
+                Contact Siva Clothings
+                today and discover
+                something made for
+                your style.
+
+            </p>
+
+
+
+            <!-- CONTACT DETAILS -->
+
+            <div class="contact-info">
+
+
+                <div>
+
+                    📞
+
+                    <strong>
+                        Phone:
+                    </strong>
+
+                    <a href="tel:9999999999">
+
+                        9999999999
+
+                    </a>
+
+                </div>
+
+
+                <div>
+
+                    ✉️
+
+                    <strong>
+                        Email:
+                    </strong>
+
+                    <a href="mailto:siva@gmail.com">
+
+                        siva@gmail.com
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- CONTACT FORM -->
+
+            <form
+                class="contact-form"
+                onsubmit="sendMessage(event)"
+            >
+
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+
+                <textarea
+                    id="message"
+                    placeholder="Your Message"
+                    required
+                ></textarea>
+
+
+                <button
+                    type="submit"
+                >
+
+                    Send Message
+
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =================================
+         FOOTER
+    ================================= -->
+
+    <footer>
+
+        BY SIVA
+
+    </footer>
+
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================= -->
+
+    <script>
+
+
+        /* =================================
+           SALE POPUP
+        ================================= */
+
+        function closeSale() {
+
+            const popup =
+                document.getElementById(
+                    "salePopup"
+                );
+
+            popup.classList.add("hidden");
+
+        }
+
+
+
+        /* =================================
+           CLOSE POPUP WHEN CLICKING
+           OUTSIDE THE BOX
+        ================================= */
+
+        document
+            .getElementById("salePopup")
+            .addEventListener(
+                "click",
+                function(event) {
+
+                    if (
+                        event.target === this
+                    ) {
+
+                        closeSale();
+
+                    }
+
+                }
+            );
+
+
+
+        /* =================================
+           CONTACT FORM
+        ================================= */
+
+        function sendMessage(event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document.getElementById(
+                    "name"
+                ).value;
+
+
+            alert(
+                "Thank you, " +
+                name +
+                "! Your message has been received."
+            );
+
+
+            document
+                .querySelector(
+                    ".contact-form"
+                )
+                .reset();
+
+        }
+
+
+
+        /* =================================
+           SMOOTH NAVIGATION
+        ================================= */
+
+        document
+            .querySelectorAll(
+                "nav a"
+            )
+            .forEach(function(link) {
+
+
+                link.addEventListener(
+                    "click",
+                    function(event) {
+
+                        event.preventDefault();
+
+
+                        const target =
+                            document.querySelector(
+                                this.getAttribute(
+                                    "href"
+                                )
+                            );
+
+
+                        target.scrollIntoView({
+
+                            behavior:
+                                "smooth"
+
+                        });
+
+                    }
+                );
+
+            });
+
+
+    </script>
+
+
+</body>
+
+</html>
+```
